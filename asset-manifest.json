@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/AIDRS-WAF/waf-dashboard/static/css/main.6e880cf6.css",
+    "main.js": "/AIDRS-WAF/waf-dashboard/static/js/main.8fb16e05.js",
+    "static/js/453.cf3fdc3e.chunk.js": "/AIDRS-WAF/waf-dashboard/static/js/453.cf3fdc3e.chunk.js",
+    "index.html": "/AIDRS-WAF/waf-dashboard/index.html",
+    "main.6e880cf6.css.map": "/AIDRS-WAF/waf-dashboard/static/css/main.6e880cf6.css.map",
+    "main.8fb16e05.js.map": "/AIDRS-WAF/waf-dashboard/static/js/main.8fb16e05.js.map",
+    "453.cf3fdc3e.chunk.js.map": "/AIDRS-WAF/waf-dashboard/static/js/453.cf3fdc3e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6e880cf6.css",
+    "static/js/main.8fb16e05.js"
+  ]
+}
