@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+tensorflow  # or pytorch
+requests
+pydantic
+python-dotenv
